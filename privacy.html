@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PhotoPin — Privacy Policy &amp; Terms</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --surface: #f5f5f7;
+    --text: #1d1d1f;
+    --muted: #515154;
+    --accent: #0071e3;
+    --border: #d2d2d7;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1115;
+      --surface: #181b22;
+      --text: #f5f5f7;
+      --muted: #a1a1a6;
+      --accent: #4da3ff;
+      --border: #2c2f36;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+  }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 48px 24px 72px; }
+  header { margin-bottom: 28px; padding-bottom: 20px; border-bottom: 1px solid var(--border); }
+  h1 { font-size: 28px; line-height: 1.2; margin: 0 0 10px; }
+  .meta { color: var(--muted); font-size: 14px; margin: 0; }
+  h2 { font-size: 19px; margin: 28px 0 10px; }
+  ul { padding-left: 20px; }
+  li { margin: 8px 0; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>PhotoPin — Terms &amp; Conditions and Privacy Policy</h1>
+    <p class="meta">
+      <strong>Effective Date:</strong> December 25, 2026 &middot;
+      <strong>Developer:</strong> Mahesh Vanga &middot;
+      <strong>Applies To:</strong> macOS, iOS (iPhone &amp; iPad), and Android &middot;
+      <strong>Support:</strong> <a href="mailto:feedbackapp.support@gmail.com">feedbackapp.support@gmail.com</a>
+    </p>
+  </header>
+
+  <h2>1. Privacy &amp; User Data — Your Photos and Videos Never Leave Your Device</h2>
+  <p>PhotoPin is designed with a strict <strong>100% on-device privacy architecture</strong>:</p>
+  <ul>
+    <li><strong>No Uploads, Sharing, or Leaks:</strong> PhotoPin reads your photos, videos, folder names, and embedded GPS EXIF metadata strictly locally on your device. PhotoPin never uploads, copies, shares, sells, transmits, or leaks your photos, videos, thumbnails, or library index to the developer or any third-party server.</li>
+    <li><strong>No Accounts &amp; No Tracking:</strong> PhotoPin does not require sign-in, does not collect personal identifiers, and does not include advertising SDKs, behavioral analytics, or third-party trackers.</li>
+    <li><strong>Local Cache Only:</strong> Any thumbnail or spatial index cache created for performance is stored solely inside the app's private local storage on your device and is removed when you uninstall the app.</li>
+  </ul>
+
+  <h2>2. Device Permissions</h2>
+  <p>PhotoPin requests only the minimum permissions needed for its core features, and you remain in full control through your device's Settings:</p>
+  <ul>
+    <li><strong>Photos &amp; Videos (All or Selected Only):</strong> Used exclusively on-device to read thumbnails, timestamps, and media locations so they can be pinned on the map.</li>
+    <li><strong>Photo GPS Metadata (<code>ACCESS_MEDIA_LOCATION</code> on Android):</strong> Used exclusively on-device to read the original unredacted GPS coordinates stored inside your own photos and videos.</li>
+    <li><strong>Device Location (Optional):</strong> Completely optional. PhotoPin works fully without device location access; if granted, it is only used locally on-device for map centering.</li>
+  </ul>
+
+  <h2>3. Map Providers, Data Transmission &amp; Attribution</h2>
+  <p>PhotoPin lets you choose your preferred map provider in Settings. When loading a map or looking up a place name:</p>
+  <ul>
+    <li><strong>What is sent:</strong> To display map tiles, your device connects directly to the selected map provider's servers with standard map viewport requests (tile coordinates and IP address). When you open an individual photo to view its human-readable place name, only that photo's latitude and longitude coordinates are sent to your operating system's reverse-geocoding service (<code>CLGeocoder</code> on Apple platforms / <code>Geocoder</code> on Android). <strong>Your photos, videos, filenames, and personal library are never sent to any map provider.</strong></li>
+    <li><strong>Apple Maps (iOS &amp; macOS):</strong> Rendered natively via Apple MapKit and subject to Apple's MapKit and Apple Maps terms of use.</li>
+    <li><strong>OpenFreeMap (iOS &amp; Android):</strong> Vector map tiles provided by OpenFreeMap (OpenFreeMap &copy; OpenMapTiles &bull; Data from OpenStreetMap). OpenStreetMap map data is licensed under the Open Database License (ODbL).</li>
+    <li><strong>OpenStreetMap (iOS &amp; Android):</strong> Raster map tiles provided by OpenStreetMap contributors (&copy; OpenStreetMap contributors), licensed under the Open Database License (ODbL).</li>
+  </ul>
+
+  <h2>4. Terms &amp; Conditions — Acceptable Use &amp; Intellectual Property</h2>
+  <ul>
+    <li>You retain 100% ownership and copyright of all photos, videos, and files you view in PhotoPin.</li>
+    <li>You agree to comply with the license terms and attribution requirements of the third-party map providers listed in Section 3.</li>
+    <li>You may not use PhotoPin to scrape, bulk-download, or redistribute map tiles in violation of the respective map provider's usage policies.</li>
+  </ul>
+
+  <h2>5. Disclaimer of Warranties &amp; Limitation of Liability</h2>
+  <p>PhotoPin is provided <strong>"AS IS"</strong> and <strong>"AS AVAILABLE"</strong>, without warranties of any kind, express or implied. Because map rendering relies on third-party map tile providers and device network connectivity, the developer does not guarantee uninterrupted map availability or the geographic accuracy of third-party map data or GPS metadata embedded in your files. To the maximum extent permitted by applicable law, the developer shall not be liable for any indirect, incidental, or consequential damages arising from your use of the app.</p>
+
+  <h2>6. Changes to These Terms</h2>
+  <p>These Terms &amp; Conditions and Privacy Policy may be updated as PhotoPin evolves. The latest version will always be accessible inside the app's Settings screen and on this official page.</p>
+
+  <h2>7. Contact</h2>
+  <p>For questions, support requests, bug reports, or privacy inquiries regarding PhotoPin, contact <strong>Mahesh Vanga</strong> at <a href="mailto:feedbackapp.support@gmail.com">feedbackapp.support@gmail.com</a>.</p>
+
+  <footer>
+    &copy; 2026 Mahesh Vanga &middot; <a href="index.html">Back to Support</a>
+  </footer>
+</div>
+</body>
+</html>

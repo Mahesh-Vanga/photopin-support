@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PhotoPin — Support, Terms &amp; Privacy</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --surface: #f5f5f7;
+    --text: #1d1d1f;
+    --muted: #515154;
+    --accent: #0071e3;
+    --border: #d2d2d7;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1115;
+      --surface: #181b22;
+      --text: #f5f5f7;
+      --muted: #a1a1a6;
+      --accent: #4da3ff;
+      --border: #2c2f36;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+  }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 48px 24px 72px; }
+  header { margin-bottom: 32px; padding-bottom: 24px; border-bottom: 1px solid var(--border); }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 8px; }
+  .subtitle { color: var(--muted); margin: 0 0 16px; font-size: 16px; }
+  .nav { display: flex; gap: 16px; flex-wrap: wrap; font-size: 14px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px 22px;
+    margin: 24px 0;
+  }
+  h2 { font-size: 20px; margin: 32px 0 10px; }
+  ul { padding-left: 20px; }
+  li { margin: 8px 0; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>PhotoPin Support</h1>
+    <p class="subtitle">Pin your photos and videos on an interactive map—100% privately on your device.</p>
+    <div class="nav">
+      <a href="#support">Support</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="#terms">Terms &amp; Conditions</a>
+    </div>
+  </header>
+
+  <section id="support" class="card">
+    <h2 style="margin-top:0;">Contact Support</h2>
+    <p>For help, bug reports, feature requests, or privacy questions regarding PhotoPin for <strong>macOS</strong>, <strong>iOS (iPhone &amp; iPad)</strong>, or <strong>Android</strong>, email:</p>
+    <p style="font-size:17px;margin-bottom:0;"><strong><a href="mailto:feedbackapp.support@gmail.com">feedbackapp.support@gmail.com</a></strong></p>
+  </section>
+
+  <h2>Quick Help</h2>
+  <ul>
+    <li><strong>macOS (PhotoPin: Photo Map for Mac):</strong> Click <em>Select Source</em> or drag and drop any Finder folder or external SSD/drive containing geotagged photos or videos to pin them on the map.</li>
+    <li><strong>iOS (PhotoPin: Photo Map Viewer):</strong> Accept Terms and grant Photos access (All Photos or Selected Photos) to view your geotagged library on Apple Maps or OpenStreetMap.</li>
+    <li><strong>Android (PhotoPin):</strong> Accept Terms and grant Photos &amp; Videos access to browse your gallery on OpenStreetMap.</li>
+    <li><strong>No-GPS Album:</strong> Photos and videos without GPS coordinates are organized separately in the local No-GPS Album (adjustable in Settings).</li>
+  </ul>
+
+  <h2 id="privacy">Privacy Policy Summary</h2>
+  <p>PhotoPin reads your photos, videos, folder names, and embedded GPS EXIF metadata <strong>strictly locally on your device</strong>. There are no accounts, no servers, no cloud uploads, no ads, and no tracking. Read the full <a href="privacy.html">Privacy Policy &amp; Terms</a>.</p>
+
+  <h2 id="terms">Terms &amp; Conditions</h2>
+  <ul>
+    <li>You retain 100% ownership and copyright of all photos, videos, and files you view in PhotoPin.</li>
+    <li>You agree to comply with the license terms and attribution requirements of Apple Maps, OpenStreetMap (&copy; OpenStreetMap contributors, ODbL), and OpenFreeMap.</li>
+    <li>You may not use PhotoPin to scrape, bulk-download, or redistribute map tiles in violation of map provider policies.</li>
+    <li>PhotoPin is provided <strong>"AS IS"</strong> and <strong>"AS AVAILABLE"</strong>, without warranties of any kind.</li>
+  </ul>
+
+  <footer>
+    &copy; 2026 Mahesh Vanga &middot; PhotoPin for macOS, iOS, and Android &middot; <a href="privacy.html">Privacy Policy</a>
+  </footer>
+</div>
+</body>
+</html>
